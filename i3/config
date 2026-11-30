@@ -38,7 +38,7 @@ exec --no-startup-id udiskie &
 
 exec --no-startup-id setxkbmap -layout us,ru
 
-exec_always --no-startup-id feh --bg-fill ~/img/ascii_art_2_negate.png
+exec_always --no-startup-id feh --bg-fill ~/img/wallpaper.png
 
 
 # Use pactl to adjust volume in PulseAudio.
